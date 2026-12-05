@@ -11,23 +11,23 @@
 
 ## 👋 Olá, eu sou o João
 
-Sou um desenvolvedor criativo de Recife (PE) e gosto de usar a tecnologia para resolver problemas do dia a dia. Estou aberto a projetos e parcerias. Se você tem um problema que dá trabalho todo dia, me conta.
+Sou desenvolvedor **full stack** de Recife (PE), com destaque em **Python, IA, HTML e CSS**. Gosto de usar a tecnologia para resolver problemas do dia a dia. Estou aberto a projetos e parcerias. Se você tem um problema que dá trabalho todo dia, me conta.
 
-> 🇬🇧 **English:** I'm a creative developer from Recife, Brazil, and I like using technology to solve everyday problems. Open to projects and partnerships — if something costs you time every single day, tell me about it.
+> 🇬🇧 **English:** I'm a **full-stack** developer from Recife, Brazil, focused on **Python, AI, HTML and CSS**. I like using technology to solve everyday problems. Open to projects and partnerships — if something costs you time every single day, tell me about it.
 
 ## 🧰 Tecnologias · Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vercel&theme=dark" alt="HTML, CSS, JavaScript, Python, Git, GitHub, Vercel">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vercel&theme=dark" alt="Python, HTML, CSS, JavaScript, Git, GitHub, Vercel">
+  <br>
+  <img src="https://img.shields.io/badge/IA%20%C2%B7%20AI-LLMs%2C%20agentes%20e%20automa%C3%A7%C3%A3o-303338?style=for-the-badge&logo=openai&logoColor=F47B20" alt="IA: LLMs, agentes e automação">
 </p>
 
-## 🚀 Projetos · Projects
+## 🚀 Projeto em destaque · Featured project
 
 | | Projeto | O que é |
 |---|---|---|
 | 🏀 | **[Quinteto](https://github.com/joaocavalcanted/quinteto)** · [jogar / play](https://dreamteam-quinteto.vercel.app) | Draft de lendas do basquete: sorteie times de qualquer temporada da NBA (1949-50 a 2025-26) ou seleções olímpicas (1952 a 2024) e tente vencer os playoffs por 16-0. Desafio do dia, conquistas, álbum e duelo entre amigos. <br><sub>Basketball legends draft game — daily challenge, achievements and friend duels.</sub> |
-| 🧡 | **[Portfólio](https://joaocavalcante.vercel.app)** | Meu site, com retrato em pixel art e versão em português, inglês e alemão. <br><sub>My site, with a pixel-art portrait, in Portuguese, English and German.</sub> |
-| 🧊 | **Depósito Alvirrubro** | Sistema de gestão para um depósito de bebidas, gelo e carvão: painel, caixa, estoque, clientes, fiado e cascos retornáveis. <br><sub>Store management system: dashboard, checkout, inventory, customer tabs and returnable bottles.</sub> |
 
 ## 📫 Contato · Contact
 
